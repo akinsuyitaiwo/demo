@@ -1,0 +1,1 @@
+import M from "@/components/admin/ModulePage";export default function Page(){return <M eyebrow="Relationships" title="Customers" description="Customer profiles will be populated from confirmed orders when a production backend is connected."/>}

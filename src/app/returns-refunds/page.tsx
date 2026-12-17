@@ -1,0 +1,1 @@
+import P from "@/components/Policy";export default function Page(){return <P title="Returns & Refunds"><p>This sample does not promise a binding return window. Eligibility may depend on product condition, category, manufacturer policy and the circumstances of delivery.</p><p>Contact the team promptly with your order reference and clear product information for assessment.</p></P>}

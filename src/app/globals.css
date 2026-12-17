@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --cream:#f6f3eb; --forest:#173f35; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { color:#20251f; background:#fbfaf7; }
+::selection { background:#173f35; color:white; }
+@layer components {
+  .container-main { @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12; }
+  .eyebrow { @apply text-[11px] font-bold uppercase tracking-[.22em] text-gold; }
+  .display { @apply font-serif text-4xl leading-[1.02] tracking-[-.03em] sm:text-5xl lg:text-7xl; }
+  .btn { @apply inline-flex h-12 items-center justify-center gap-2 rounded-full px-6 text-sm font-bold transition duration-300 focus:outline-none focus:ring-2 focus:ring-forest focus:ring-offset-2; }
+  .btn-primary { @apply btn bg-forest text-white hover:bg-[#0d3028]; }
+  .btn-light { @apply btn bg-white text-forest hover:bg-cream; }
+  .btn-outline { @apply btn border border-forest/20 text-forest hover:bg-forest hover:text-white; }
+  .field { @apply h-12 w-full rounded-xl border border-black/10 bg-white px-4 text-sm outline-none transition focus:border-forest focus:ring-2 focus:ring-forest/10; }
+}
+

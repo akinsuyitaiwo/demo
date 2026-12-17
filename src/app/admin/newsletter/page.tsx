@@ -1,0 +1,1 @@
+import M from "@/components/admin/ModulePage";export default function Page(){return <M eyebrow="Audience" title="Newsletter" description="View browser-local sample signups and prepare future campaign integrations."/>}

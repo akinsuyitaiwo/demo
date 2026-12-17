@@ -1,0 +1,1 @@
+import M from "@/components/admin/ModulePage";export default function Page(){return <M eyebrow="Customer care" title="Support" description="A future shared inbox for product questions, delivery enquiries and WhatsApp handoffs."/>}

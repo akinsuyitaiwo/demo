@@ -1,0 +1,1 @@
+import M from "@/components/admin/ModulePage";export default function Page(){return <M eyebrow="Editorial" title="Journal" description="Draft and organize buying guides, home inspiration and embedded product recommendations."/>}

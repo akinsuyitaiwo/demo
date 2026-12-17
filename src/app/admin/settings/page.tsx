@@ -1,0 +1,1 @@
+import M from "@/components/admin/ModulePage";export default function Page(){return <M eyebrow="Configuration" title="Store settings" description="Demo business details, announcement text and future legal-content settings live here. Roles are illustrative and not securely enforced."/>}

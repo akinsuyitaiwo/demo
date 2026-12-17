@@ -1,0 +1,1 @@
+import M from "@/components/admin/ModulePage";export default function Page(){return <M eyebrow="Campaigns" title="Promotions" description="Manage sample announcement banners, curated deals and recommended product placements."/>}
